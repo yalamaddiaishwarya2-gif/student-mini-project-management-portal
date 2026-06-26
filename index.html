@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Best Practices -->
+    <title>Student Mini Project Management Portal | Track Microtasks & Academic Projects</title>
+    <meta name="description" content="An interactive and modern dashboard for students to create, organize, and manage academic projects and microtasks. Supports dark mode, real-time search, filter, and automatic fallback database." />
+    <meta name="keywords" content="student project portal, task manager, academic project tracker, mini project management, react task board" />
+    <meta name="author" content="Student Mini Project Management Portal" />
+
+    <!-- Theme Initialization to prevent flash on load -->
+    <script>
+      (function() {
+        const savedTheme = localStorage.getItem('theme');
+        const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (savedTheme === 'dark' || (!savedTheme && systemDark)) {
+          document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-800 dark:bg-dark-bg dark:text-slate-150 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
